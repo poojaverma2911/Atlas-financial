@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Atlas — Financial Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<div id="ticker" class="ticker">
+  <div class="ticker-track" id="tickerTrack">Loading market data…</div>
+</div>
+
+<div class="shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">◆</span>
+      <div>
+        <div class="brand-name">Atlas</div>
+        <div class="brand-sub">Financial Assistant</div>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h3>Profile</h3>
+      <div id="profileBody" class="panel-body muted">Not set up yet — just start chatting.</div>
+    </section>
+
+    <section class="panel">
+      <h3>Watchlist</h3>
+      <div id="watchlistBody" class="panel-body muted">Nothing tracked yet.</div>
+    </section>
+
+    <section class="panel">
+      <h3>Alerts &amp; Reminders</h3>
+      <div id="alertsBody" class="panel-body muted">None set.</div>
+    </section>
+
+    <section class="panel">
+      <h3>Connections</h3>
+      <div id="integrationsBody" class="panel-body muted">Gmail · Calendar · Drive · Sheets</div>
+    </section>
+
+    <div class="sidebar-footnote">
+      This dashboard is a text-only test surface. Voice &amp; image messages, plus daily
+      proactive briefs, run on the real Telegram bot.
+    </div>
+  </aside>
+
+  <main class="chat">
+    <div class="chat-header">
+      <div>
+        <div class="chat-title">Conversation</div>
+        <div class="chat-subtitle" id="sessionLabel">session — connecting…</div>
+      </div>
+      <button id="resetBtn" class="ghost-btn" title="Start a fresh session">New session</button>
+    </div>
+
+    <div id="messages" class="messages">
+      <div class="msg assistant">
+        <div class="bubble">
+          Hi — I'm Atlas. Tell me a bit about what you do and what you follow in the markets,
+          and I'll start tailoring things for you. Ask me anything, naturally — no commands needed.
+        </div>
+      </div>
+    </div>
+
+    <form id="composer" class="composer">
+      <input id="input" type="text" autocomplete="off" placeholder="Message Atlas…" />
+      <button type="submit" id="sendBtn">Send</button>
+    </form>
+  </main>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
